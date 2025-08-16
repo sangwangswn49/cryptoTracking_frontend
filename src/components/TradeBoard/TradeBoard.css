@@ -1,0 +1,90 @@
+.crypto-container {
+    margin: 5% 38.5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: transparent;
+    border-radius: 15px;
+    padding: 20px;
+    width: 350px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    border: 1px solid goldenrod;
+  }
+
+  h1 {
+    font-size: 1rem;
+    margin-bottom: 20px;
+
+  }
+
+  .input-container {
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    border: 1px solid #2b313d;
+    padding: 8px;
+    border-radius: 15px;
+    margin: 15px;
+  }
+
+  .inputt {
+    background-color: transparent;
+    border: none;
+    outline: none;  
+    width: 177px;
+    border-radius: 15px;
+  }
+
+  .crypto-info {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  p{
+    margin-top: 10px;
+  }
+
+  .align{
+    text-align: left;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .btn {
+    border: 1px solid goldenrod;
+    background: #0d4e71;
+    color: white;
+    margin-bottom: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 15px; 
+    padding: 8px 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+  }
+  .btn:hover {
+    transform: scale(1.05);
+  }
+
+  select{
+    border: 1px solid goldenrod;
+    background: #0d4e71;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 15px; 
+    padding: 4px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+  select:hover{
+  transform: scale(1.05);
+}
+
+  option{
+    background-color: transparent;
+}

@@ -1,0 +1,94 @@
+.App {
+    padding-top: 100px;
+    font-family: sans-serif;
+    text-align: center;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    background: linear-gradient(#031951, #0d4e71, #13709b);
+    color: white;
+    min-height: 100vh;
+    font-weight: 550;
+
+  }
+  h2{
+    padding: 20px;
+  }
+.button_controls{
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+}
+  .button {
+    border: 2px solid goldenrod;
+    background: #0d4e71;
+    color: white;
+    font-size: 16px;
+    padding: 10px 30px;
+    border-radius: 15px;
+    cursor: pointer;
+  }
+  .button:hover {
+    transform: scale(1.05);
+  }
+
+  .signup{
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    font-style:italic;
+    margin-left: 5px;
+  }
+  .signup:hover {
+    transform: scale(1.05);
+    
+  }
+
+  .form__controls {
+    margin: 10px;
+    padding: 2px;
+    font-size: 15px;
+  }
+  .form__controls > label {
+    margin-right: 10px;
+    width: 100px;
+    height: 30px;
+    padding-right: 10px;
+  }
+  .form__controls > input {
+    width: 200px;
+    height: 30px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    transition: 0.1s ease-in-out;
+  }
+  .form__controls > input:focus {
+    outline: 2px solid #84c586;
+    outline-offset: 1px;
+    transform: scale(1.05);
+  }
+  
+  .form__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid goldenrod;
+    border-radius: 15px;
+    margin: auto;
+    padding: 10px;
+    width: 450px;
+    
+  }
+
+  .modal{
+    padding-bottom: 45vh;
+  }
+  @media only screen and (max-width: 480px) {
+    .form__container {
+      width: 290px;
+    }
+    .form__controls > input {
+      width: 150px;
+    }
+  }
+  

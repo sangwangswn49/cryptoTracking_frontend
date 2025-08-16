@@ -1,0 +1,19 @@
+.coin-info1{
+    max-width: 600px;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.info1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 30px;
+}
+
+.coin-info1 ul:hover{
+    color: #2761ff;
+    transform: scale(1.05);
+}

@@ -1,0 +1,87 @@
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 10%;
+    border-bottom: 1px solid goldenrod;
+}
+
+.navbar .img{
+    width: 298px;
+}
+
+.navbar ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    font-weight: 550;
+    margin-left: 80px;
+}
+
+.navbar li{
+    cursor: pointer;
+}
+
+.navbar li:hover{
+    border-color: gray;
+    transform: scale(1.05);
+}
+
+.nav-right{
+    display: flex;
+    align-items: center;
+    gap: max(1vw, 12px);
+}
+
+.nav-right .user{
+    display: grid;
+    place-items: center;
+}
+
+.navbar select{
+    border: 1px solid goldenrod;
+    background: #0d4e71;
+    color: white;
+    font-size: 12px;
+    padding: 5px 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+
+}
+
+.navbar select:hover{
+
+    transform: scale(1.05);
+}
+
+.navbar option{
+    background-color: transparent;
+}
+
+.navbar button{
+    border: 1px solid goldenrod;
+    background: #0d4e71;
+    color: white;
+    font-size: 12px;
+    padding: 5px 20px;
+    border-radius: 15px;
+    cursor: pointer;    
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+.navbar button:hover{
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px){
+    .navbar{
+        padding: 20px 5%;
+    }
+    .navbar button img{
+        width: 12px;
+    }
+    .navbar ul{
+        display: none;
+    }
+}
